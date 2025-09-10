@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Jupyter / Streamlit cache
+.ipynb_checkpoints
+.streamlit/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and reports
+*.log
+*.report.txt
+
+# VS Code
+.vscode/
+.history/
+
+# Python cache
+*.pyo
+*.pyd
+
+# Environment files
+.env
+*.sqlite3
